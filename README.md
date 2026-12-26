@@ -21,4 +21,4 @@ After that, updates arrive by themselves: SandFly checks installed scripts once 
 - The permissions the script asks for: screen, speech, actions, dialogs, input.
 
 **Version:** 2.9
-**Author:** Shibabudheen K.T
+**Author:** Shihabudheen K.T
