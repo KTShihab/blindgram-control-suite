@@ -20,5 +20,5 @@ After that, updates arrive by themselves: SandFly checks installed scripts once 
 - blindGram messenger (`me.blindgram.messenger`) installed.
 - The permissions the script asks for: screen, speech, actions, dialogs, input.
 
-**Version:** 2.9
+**Version:** 2.10
 **Author:** Shihabudheen K.T
